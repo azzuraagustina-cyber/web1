@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hitung Total Belanja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Hitung Total Belanja</h2>
+
+        <label>Nama Pembeli:</label>
+        <input type="text" id="nama" placeholder="Masukkan nama Anda">
+
+        <label>Harga Barang (Rp):</label>
+        <input type="number" id="harga" placeholder="Masukkan harga barang">
+
+        <label>Jumlah Barang:</label>
+        <input type="number" id="jumlah" placeholder="Masukkan jumlah barang">
+
+        <button onclick="hitungTotal()">Hitung</button>
+
+        <div id="output"></div>
+    </div>
+
+<script>
+    function hitungTotal() {
+        // ambil nilai input
+        let namaPembeli = document.getElementById("nama").value;
+        let hargaBarang = Number(document.getElementById("harga").value);
+        let jumlahBarang = Number(document.getElementById("jumlah").value);
+
+        // hitung total
+        let total = hargaBarang * jumlahBarang;
+
+        // tampilkan hasil
+        document.getElementById("output").innerHTML = `
+            <p>Halo <strong>${namaPembeli}</strong>!<br>
+            Total belanja Anda adalah: <strong>Rp ${total.toLocaleString()}</strong></p>
+        `;
+    }
+</script>
+
+</body>
+</html>

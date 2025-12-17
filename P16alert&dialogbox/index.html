@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>alert box</title>
+</head>
+<body>
+
+<h3>1.Alert Box</h3>
+<button onclick="showConfirm()">Tampilkan Confirm</button>
+
+<script>
+function showConfirm() {
+    var konfirmasi = confirm("Selamat datang di website interaktif Javascript!");
+    if (konfirmasi) {
+        alert("Anda menekan OK.");
+    } else {
+        alert("Anda menekan Batal.");
+    }
+}
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>keluar alert</title>
+</head>
+<body>
+
+<h3>2.keluar Alert</h3>
+<button onclick="showAlert()">Tampilkan Alert</button>
+
+<script>
+function showAlert() {
+    alert("Apakah anda ingin mengisi data pengguna?");
+}
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>keluar dialog box</title>
+</head>
+<body>
+
+<h3>3.Keluar dialog box</h3>
+<button onclick="showPromptAndDisplay()">Tampilkan Dialog Input</button>
+
+<p id="outputPesan"></p>
+
+<script>
+function showPromptAndDisplay() {
+    var namaPengguna = prompt("Masukkan nama Anda", "Masukkan nama Anda");
+    
+    var outputElement = document.getElementById("outputPesan");
+    if (namaPengguna !== null) {
+        
+        if (namaPengguna.trim() !== "" && namaPengguna.trim() !== "Masukkan nama Anda") {
+            outputElement.innerHTML = "Halo, *" + namaPengguna + "*! Terima kasih telah mengisi.";
+            alert("Informasi Anda: " + namaPengguna);
+        } else {
+            outputElement.innerHTML = "Anda tidak memasukkan nama, atau memasukkan teks default.";
+        }
+    } else {
+        outputElement.innerHTML = "Anda menekan tombol *Batal* pada dialog box.";
+    }
+}
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contoh Interaksi Prompt dan Tampilan Hasil</title>
+</head>
+<body>
+
+<h3>4. Keluar Informasi sesuai dengan yang di Input di Dialog Box</h3>
+<button onclick="prosesInputNama()">Mulai Interaksi</button>
+
+<div id="hasilInteraksi" style="margin-top: 15px; padding: 10px; border: 1px solid #ccc;">
+    <p>Hasil akan muncul setelah Anda mengklik tombol "Mulai Interaksi" dan memasukkan nama.</p>
+</div>
+
+<script>
+function prosesInputNama() {
+    var namaPengguna = prompt("Masukkan nama Anda", "Muhammad Rizqi Rahman"); 
+
+    var hasilElement = document.getElementById("hasilInteraksi");
+
+    if (namaPengguna !== null) {
+        
+        if (namaPengguna.trim() === "") {
+            namaPengguna = "Pengguna"; 
+        }
+        
+        var pesanHalaman = "<h2>Interaksi JavaScript</h2><p>Halo, *" + namaPengguna + "*! Terima kasih telah mengisi.</p>";
+        hasilElement.innerHTML = pesanHalaman;
+
+        alert("Informasi yang di-input: " + namaPengguna);
+        
+    } else {
+        hasilElement.innerHTML = "<p>Anda membatalkan input nama.</p>";
+    }
+}
+</script>
+
+</body>
+</html>

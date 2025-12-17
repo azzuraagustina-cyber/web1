@@ -1,0 +1,158 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f8f8;
+}
+
+header {
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: red;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 10px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    margin: 0;
+}
+
+nav li {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.breaking-news {
+    display: flex;
+    background-color: #d62828;
+    color: white;
+    padding: 10px;
+}
+
+.breaking-title {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.breaking-headline {
+    font-style: italic;
+}
+
+/* ============================= */
+/* GRID UTAMA 3 KOLOM */
+/* ============================= */
+.news-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+    width: 90%;
+    margin: 20px auto;
+}
+
+/* Latest News di kiri */
+.latest-news {
+    background-color: plum;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.latest-news h3 {
+    border-bottom: 2px solid #d62828;
+    padding-bottom: 5px;
+}
+
+.latest-news ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.latest-news li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Berita utama di tengah */
+.main-news {
+    background-color: pink;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.main-news .headline {
+    background-color: #dd588bff;
+    height: 150px;
+    text-align: center;
+    line-height: 150px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.sub-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.news-item {
+    background-color: #e98df5ff;
+    border: 1px solid #ccc;
+    height: 100px;
+    text-align: center;
+    line-height: 100px;
+}
+
+/* Sidebar di kanan */
+.sidebar .ad-box,
+.sidebar .popular-box {
+    background-color: #fa6597ff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Bagian bawah (Top Picks) */
+.top-picks {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.top-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.pick {
+    background-color: pink;
+    border: 1px solid #f17e7eff;
+    height: 120px;
+    text-align: center;
+    line-height: 120px;
+}
+
+footer {
+    text-align: center;
+    background-color: #ee9090ff;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}

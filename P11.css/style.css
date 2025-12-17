@@ -1,0 +1,105 @@
+/* Style untuk header */
+header {
+  background: linear-gradient(to right, #8e24aa, #3949ab);
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 15px 20px;
+  text-align: right;
+  letter-spacing: 1px;
+}
+
+/* Style untuk menu navigasi */
+.menu {
+  background-color: #add8e6; /* light blue */
+  padding: 20px;
+  width: 200px;
+  float: left;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+/* Style untuk link menu */
+.menu a {
+  color: #00008b;
+  text-decoration: underline;
+  display: block;
+  margin: 5px 0;
+}
+
+/* Style untuk section home */
+.home {
+  background-color: #fff200; /* yellow */
+  padding: 20px;
+  margin-left: 210px; /* memberi ruang untuk menu */
+  font-style: italic;
+  font-size: 16px;
+  font-family: 'Times New Roman', serif;
+  height: 200px;
+}
+
+/* Style untuk gallery */
+.gallery {
+  background-color: #f0f0f0;
+  padding: 15px;
+  margin: 10px;
+  border: 2px solid #ddd;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Style untuk profile */
+.profile {
+  background-color: #ffe4c4; /* bisque */
+  padding: 20px;
+  margin: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  border-radius: 8px;
+}
+
+/* Style untuk footer */
+footer {
+  background-color: #f5c6c6; /* soft pink */
+  color: #3b3a39;
+  font-size: 12px;
+  text-align: center;
+  padding: 10px;
+  clear: both;
+  border-top: 1px solid #ccc;
+}
+
+/* Style umum untuk index */
+.index-container {
+  width: 100%;
+  min-height: 400px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Style untuk logo di header */
+.logo {
+  float: left;
+  width: 100px;
+  height: auto;
+  margin-right: 20px;
+}
+
+/* Properti tambahan untuk mempercantik */
+h1, h2, h3 {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+p {
+  margin: 8px 0;
+  color: #333;
+}
+
+/* Contoh properti hover untuk menu */
+.menu a:hover {
+  color: #ff4500;
+  text-decoration: none;
+}

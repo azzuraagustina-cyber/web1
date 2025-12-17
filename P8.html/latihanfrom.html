@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran</title>
+</head>
+<body>
+    <form action="simpan_data.php" method="post" novalidate></form>
+        <h1>Form Pendaftaran</h1>
+        <hr>
+        <pre>
+NIM         : <input type="text" size="11" name="nim">
+NAMA        : <input type="text" size="25" name="nama">
+JENIS KELAMIN :
+    <input type="radio" name="jkel" value="Pria">Pria
+    <input type="radio" name="jkel" value="Wanita">Wanita
+AGAMA       :
+    <select name="agama">
+        <option value="Islam">Islam</option>
+        <option value="Kristen">Kristen</option>
+        <option value="Hindu">Hindu</option>
+        <option value="Katolik">Katolik</option>
+        <option valuue="Budha">Budha</option>
+    </select>
+STATUS      :
+    <input type="radio" name="status" value="Kawin">Kawin
+    <input type="radio" name="status" value="Belum Kawin">Belum Kawin
+JURUSAN     :
+    <select name="jurusan" size="1">
+        <option value="Sistem Informasi">Sistem Informasi</option>
+        <option value="Teknik Informatika">Teknik Informatika</option>
+        <option value="Teknik Sipil">Teknik Sipil</option>
+        <option value="Teknik Elektro">Teknik Elektro</option>
+        <option value="Teknik Industri">Teknik Industri</option>
+    </select>
+
+KETERANGAN  :
+    <textarea name="ket" rows="3" cols="30"></textarea>
+        </pre>
+        <input type="submit" value="Kirim">
+        <input type="reset" value="Ulang">
+    </form
+</body>
+</html>

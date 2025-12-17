@@ -1,0 +1,9 @@
+.gallery {
+  background-color: #f0f0f0;
+  padding: 15px;
+  margin: 10px;
+  border: 2px solid #ddd;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}

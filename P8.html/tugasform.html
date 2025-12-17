@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Penerimaan Karyawan Baru</title>
+</head>
+<body>
+    <form action="simpan_data.php" method="post" novalidate>
+    <h1>Form Penerimaan Karyawan Baru</h1>
+    <hr>
+    <pre>
+NIK        :
+<input type="text" size="25" name="nik">
+NAMA LENGKAP   : 
+<input type="text" size="25" name="nama lengkap">
+TANGGAL LAHIR   :
+<input type="date" size="25" name="date">
+JENIS KELAMIN :
+<input type="radio" name="jkel" value="Pria">Pria
+<input type="radio" name="jkel" value="Wanita">Wanita
+ALAMAT  :
+<textarea name="ket" rows="3" cols="30"></textarea>
+PENDIDIKAN TERAKHIR     :
+    <select name="pendidikan terakhir" size="1">
+        <option value="SMA">SMA</option>
+        <option value="S1">S1</option>
+        <option value="DIPLOMA 4">DIPLOMA 4</option>
+    </select>
+JABATAN YANG DILAMAR     :
+    <select name="jabatan yang dilamar" size="1">
+        <option value="Software Developer">Software Developer</option>
+        <option value="Data Scientist">Data Scientist</option>
+        <option value="IT Support/Specialist">IT Support/Specialist</option>
+        <option value="System Administator">System Administator</option>
+    </select>
+UPLOAD CV (PDF/DOC)     :
+<input type="file"
+    </pre>
+<input type="Submit" value="kirim"><input type="reset" value="ulang">
+    </form>
+</body>
+</html>
